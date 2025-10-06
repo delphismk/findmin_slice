@@ -12,7 +12,7 @@ func ErrHandleBC(list []int) error {
 	return nil
 }
 
-func biggerChoiseIndexUse(list []int) (int, error) {
+func smallerChoiseIndexUse(list []int) (int, error) {
 	if err := ErrHandleBC(list); err != nil {
 		return 0, err
 	}
@@ -25,7 +25,7 @@ func biggerChoiseIndexUse(list []int) (int, error) {
 	return s, nil
 }
 
-func biggerChoiseRangeUse(list []int) (int, error) {
+func smallerChoiseRangeUse(list []int) (int, error) {
 	if err := ErrHandleBC(list); err != nil {
 		return 0, err
 	}
@@ -42,8 +42,8 @@ func main() {
 	// l := []int{100, 300, 23, 11, 23, 2, 4, 6, 4}
 	l := []int{}
 
-	answer1, err1 := biggerChoiseIndexUse(l)
-	answer2, err2 := biggerChoiseRangeUse(l)
+	answer1, err1 := smallerChoiseIndexUse(l)
+	answer2, err2 := smallerChoiseRangeUse(l)
 	if err1 != nil {
 		fmt.Printf("Error cause in biggerChoiseIndexUse :%v\n", err1)
 	}
